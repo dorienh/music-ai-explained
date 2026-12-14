@@ -19,6 +19,7 @@ By Dorien Herremans. Articles: [Music & AI on Medium](https://medium.com/@dorien
 | `07-symbolic-vs-audio/` | Notes or Sound? Symbolic and Audio Music Generation Compared `[link]` | Four notes written six ways, six tokenizations of the Bach chorales against audio codecs, a trumpet turned into notes and back, a small transformer trained on 371 chorales, text2midi against MusicGen on one prompt |
 | `08-open-vs-closed/` | Open or Closed? What It Really Takes to Run an AI Music Model Yourself `[link]` | Memory from parameter counts, measured memory and speed of MusicGen-small and -medium, weights rounded to fewer bits, cost per song |
 | `09-new-backbones/` | Does Music AI Need a New Engine? Transformers Against State Space Models `[link]` | A selective state space block (the core of Mamba) in plain PyTorch, timed against attention from 512 to 65,536 frames, and trained against a transformer on the Bach chorales |
+| `10-generate-a-song-locally/` | I Generated a Full Song With Vocals on My Laptop `[link]` | Installing ACE Music v1 Flash from source, timing every stage of 48 songs (loop depth, draft model, 4 vs 8 bits, streaming vs whole song, score first), memory per process, lyric word error rate with HTDemucs and Whisper |
 
 ## Notebooks
 
@@ -57,6 +58,7 @@ Notes:
 - `ffmpeg` with libmp3lame and libopus is needed for the MP3 and Opus comparisons.
 - Everything runs on a laptop CPU except `04-.../ldm_timing.py`, which wants a GPU (`python ldm_timing.py mps` or `cuda`).
 - Model weights download on first use (a few GB in total for folders 03 to 07; `08-.../measure_local.py` adds 8 GB for MusicGen-medium).
+- `10-generate-a-song-locally/` runs in its own environment with the ACE Music code and 11 GB of weights, outside this repository: see that folder's README. It needs an Apple-silicon Mac (or edit the backend for NVIDIA). It has no notebook, because the model does not fit a free Colab session.
 - `07-.../text_to_notes_vs_text_to_sound.py` needs a clone of [text2midi](https://github.com/AMAAI-Lab/text2midi) next to this repository; the script's first lines say how.
 - The published numbers were produced on an Apple silicon Mac with Python 3.12, torch 2.3, transformers 4.47 and diffusers 0.31. Timings will differ on your machine; the other results should match closely.
 

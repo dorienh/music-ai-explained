@@ -3,3 +3,6 @@ out/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+# Article 10: every run's WAV stays outside the repo (~/ace-music/clips)
+10-generate-a-song-locally/audio/*.wav

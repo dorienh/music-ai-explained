@@ -1,0 +1,224 @@
+{
+ "abc#2": {
+  "md5": "fe98705290172225660b05bb66ca6ef8",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quite wet and grey I almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way we came We'll find the room is still the same Turn down low, it plays the songs we used to know I write your name and wipe it clean and wonder where the time has been But I keep a light on by the door like I've done a year before If you come back the way we came you'll find the loom is still the same",
+  "wer": 0.10084033613445378,
+  "reference_words": 119
+ },
+ "abc#3": {
+  "md5": "fe98705290172225660b05bb66ca6ef8",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quite wet and grey I almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way we came We'll find the room is still the same Turn down low, it plays the songs we used to know I write your name and wipe it clean and wonder where the time has been But I keep a light on by the door like I've done a year before If you come back the way we came you'll find the loom is still the same",
+  "wer": 0.10084033613445378,
+  "reference_words": 119
+ },
+ "abc": {
+  "md5": "fe98705290172225660b05bb66ca6ef8",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quite wet and grey I almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way we came We'll find the room is still the same Turn down low, it plays the songs we used to know I write your name and wipe it clean and wonder where the time has been But I keep a light on by the door like I've done a year before If you come back the way we came you'll find the loom is still the same",
+  "wer": 0.10084033613445378,
+  "reference_words": 119
+ },
+ "base#2": {
+  "md5": "19f6e60ee901f2e08d07bace04d35e89",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray Who's let you go today? But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Always turned down though It plays the songs we used to know Write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I've done a year before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.10084033613445378,
+  "reference_words": 119
+ },
+ "base#3": {
+  "md5": "19f6e60ee901f2e08d07bace04d35e89",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray Who's let you go today? But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Always turned down though It plays the songs we used to know Write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I've done a year before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.10084033613445378,
+  "reference_words": 119
+ },
+ "base": {
+  "md5": "19f6e60ee901f2e08d07bace04d35e89",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray Who's let you go today? But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Always turned down though It plays the songs we used to know Write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I've done a year before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.10084033613445378,
+  "reference_words": 119
+ },
+ "bits8#2": {
+  "md5": "1a02962704fe9eb4c462a6441d02f465",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quietly wet and gray I almost let you go today But I keep a light on by the door before If you come back the way you came You'll find room is still the same The radio is turned down though, it plays the songs we used to know I write your name and wipe it clean, and wonder where the time has been But I keep the light on by the door, like I've done the year before You come back the way you came",
+  "wer": 0.12612612612612611,
+  "reference_words": 111
+ },
+ "bits8#3": {
+  "md5": "1a02962704fe9eb4c462a6441d02f465",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quietly wet and gray I almost let you go today But I keep a light on by the door before If you come back the way you came You'll find room is still the same The radio is turned down though, it plays the songs we used to know I write your name and wipe it clean, and wonder where the time has been But I keep the light on by the door, like I've done the year before You come back the way you came",
+  "wer": 0.12612612612612611,
+  "reference_words": 111
+ },
+ "bits8": {
+  "md5": "1a02962704fe9eb4c462a6441d02f465",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quietly wet and gray I almost let you go today But I keep a light on by the door before If you come back the way you came You'll find room is still the same The radio is turned down though, it plays the songs we used to know I write your name and wipe it clean, and wonder where the time has been But I keep the light on by the door, like I've done the year before You come back the way you came",
+  "wer": 0.12612612612612611,
+  "reference_words": 111
+ },
+ "depth1#2": {
+  "md5": "d9e4cb99cc55f81dba57146b61fb5ff6",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I have done before If you come back the way you came You'll find the moon is still the same The songs we used to know, I'll write your name and wipe it clean I wonder where the time has been I keep a light on by the door, like I have done If you come back the way you came You'll find your own is still the same",
+  "wer": 0.16806722689075632,
+  "reference_words": 119
+ },
+ "depth1#3": {
+  "md5": "d9e4cb99cc55f81dba57146b61fb5ff6",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I have done before If you come back the way you came You'll find the moon is still the same The songs we used to know, I'll write your name and wipe it clean I wonder where the time has been I keep a light on by the door, like I have done If you come back the way you came You'll find your own is still the same",
+  "wer": 0.16806722689075632,
+  "reference_words": 119
+ },
+ "depth1": {
+  "md5": "d9e4cb99cc55f81dba57146b61fb5ff6",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I have done before If you come back the way you came You'll find the moon is still the same The songs we used to know, I'll write your name and wipe it clean I wonder where the time has been I keep a light on by the door, like I have done If you come back the way you came You'll find your own is still the same",
+  "wer": 0.16806722689075632,
+  "reference_words": 119
+ },
+ "depth3#2": {
+  "md5": "c4247e45c0b59c33f1364264ce5b3b35",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray Almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Let's turn down the place the songs we used to know Your name and wipe it clean And I wonder where the time has been But I keep a lie on by the door like I have done the year before If you come back the way you came you'll find the room is still the same",
+  "wer": 0.1092436974789916,
+  "reference_words": 119
+ },
+ "depth3#3": {
+  "md5": "c4247e45c0b59c33f1364264ce5b3b35",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray Almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Let's turn down the place the songs we used to know Your name and wipe it clean And I wonder where the time has been But I keep a lie on by the door like I have done the year before If you come back the way you came you'll find the room is still the same",
+  "wer": 0.1092436974789916,
+  "reference_words": 119
+ },
+ "depth3": {
+  "md5": "c4247e45c0b59c33f1364264ce5b3b35",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray Almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Let's turn down the place the songs we used to know Your name and wipe it clean And I wonder where the time has been But I keep a lie on by the door like I have done the year before If you come back the way you came you'll find the room is still the same",
+  "wer": 0.1092436974789916,
+  "reference_words": 119
+ },
+ "nodraft#2": {
+  "md5": "92fae560da40af37f1cd6487f43f2b70",
+  "transcript": "The kettle homes before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep the light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same The radio is turned down Plays the songs we used to know I write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I have done here before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.06722689075630252,
+  "reference_words": 119
+ },
+ "nodraft#3": {
+  "md5": "92fae560da40af37f1cd6487f43f2b70",
+  "transcript": "The kettle homes before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep the light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same The radio is turned down Plays the songs we used to know I write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I have done here before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.06722689075630252,
+  "reference_words": 119
+ },
+ "nodraft": {
+  "md5": "92fae560da40af37f1cd6487f43f2b70",
+  "transcript": "The kettle homes before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep the light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same The radio is turned down Plays the songs we used to know I write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I have done here before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.06722689075630252,
+  "reference_words": 119
+ },
+ "whole#2": {
+  "md5": "f9c65f7038dcf974eb74d8afd11dce7f",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Oh, it's turned down low It plays the songs we used to know I write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I have done the year before If you come back the way you came We'll find the room is still the same",
+  "wer": 0.05042016806722689,
+  "reference_words": 119
+ },
+ "whole#3": {
+  "md5": "f9c65f7038dcf974eb74d8afd11dce7f",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Oh, it's turned down low It plays the songs we used to know I write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I have done the year before If you come back the way you came We'll find the room is still the same",
+  "wer": 0.05042016806722689,
+  "reference_words": 119
+ },
+ "whole#4": {
+  "md5": "f9c65f7038dcf974eb74d8afd11dce7f",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Oh, it's turned down low It plays the songs we used to know I write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I have done the year before If you come back the way you came We'll find the room is still the same",
+  "wer": 0.05042016806722689,
+  "reference_words": 119
+ },
+ "whole#5": {
+  "md5": "f9c65f7038dcf974eb74d8afd11dce7f",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Oh, it's turned down low It plays the songs we used to know I write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I have done the year before If you come back the way you came We'll find the room is still the same",
+  "wer": 0.05042016806722689,
+  "reference_words": 119
+ },
+ "whole": {
+  "md5": "f9c65f7038dcf974eb74d8afd11dce7f",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same Oh, it's turned down low It plays the songs we used to know I write your name and wipe it clean I wonder where the time has been But I keep a light on by the door Like I have done the year before If you come back the way you came We'll find the room is still the same",
+  "wer": 0.05042016806722689,
+  "reference_words": 119
+ },
+ "whole@11": {
+  "md5": "e31a04b248a2593c1ce500ce1c8cc2bb",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I've done the year before If you come back the way you came You'll find the room is still the same The radio is turned down though it plays the songs we used to know I'll write your name and wipe it clean and wonder where the time has been But I keep a light on by the door like I've done the year before If you come back the way you came you'll find the room is still the same",
+  "wer": 0.058823529411764705,
+  "reference_words": 119
+ },
+ "whole@23": {
+  "md5": "86c44856eed23fcb5bab633ff7149322",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today I don't lie before it If you come back the way you came You'll find the room is still the same Oh, it's turned down low Ways the songs we used to know I write your name and write it clean And wonder where the time has been By the door like I am You came, you'll find we're almost still the same",
+  "wer": 0.3486238532110092,
+  "reference_words": 109
+ },
+ "whole_bits8#2": {
+  "md5": "6475edd8c624c74eff00d1628870bcf8",
+  "transcript": "The kettle hums before the sun I count the windows one by one This street is quiet and wet and gray I almost let you go today But I keep the light on by the door You come back the way you came Your fine room is still the same The radio is turned down It plays the songs we used to know I write your name and wipe it clean And wonder where the time has been But I keep the light on by the door like the way you came",
+  "wer": 0.2079207920792079,
+  "reference_words": 101
+ },
+ "whole_bits8": {
+  "md5": "6475edd8c624c74eff00d1628870bcf8",
+  "transcript": "The kettle hums before the sun I count the windows one by one This street is quiet and wet and gray I almost let you go today But I keep the light on by the door You come back the way you came Your fine room is still the same The radio is turned down It plays the songs we used to know I write your name and wipe it clean And wonder where the time has been But I keep the light on by the door like the way you came",
+  "wer": 0.2079207920792079,
+  "reference_words": 101
+ },
+ "whole_depth1#2": {
+  "md5": "7158ad306b11b3534947de057e597dd5",
+  "transcript": "the kettle hums before the sun i count the windows one by one the street is quiet white and gray i almost let you go today but i keep the light on by the door like i have done if you come back the way you came you'll find the moon is still the same It's the songs we used to know And wipe it clean The time has been But I keep a light on that door Like I have done If you come back the way you came You'll find the moon is still the same",
+  "wer": 0.23529411764705882,
+  "reference_words": 119
+ },
+ "whole_depth1": {
+  "md5": "7158ad306b11b3534947de057e597dd5",
+  "transcript": "the kettle hums before the sun i count the windows one by one the street is quiet white and gray i almost let you go today but i keep the light on by the door like i have done if you come back the way you came you'll find the moon is still the same It's the songs we used to know And wipe it clean The time has been But I keep a light on that door Like I have done If you come back the way you came You'll find the moon is still the same",
+  "wer": 0.23529411764705882,
+  "reference_words": 119
+ },
+ "whole_depth1@11": {
+  "md5": "773d5ab568cf3aa99acfd499a2e75d81",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I've done the year before If you come back the way it came You'll find the room is still the same You'll replace the songs we used to know I write your name and why they're clean Wonder where the time has been But I keep a light on by the door Like I've done a year before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.15126050420168066,
+  "reference_words": 119
+ },
+ "whole_depth1@23": {
+  "md5": "bf54cf072d855cdf78c361e6e0df8bf6",
+  "transcript": "I count the windows one by one The street is quiet, wet and grey I almost let you go today But I keep the light on by the door Like I had done a year before If you come back the way you came You'll find the room is still the same The radio is turned down, the load plays the songs we used to know I write your name and wipe it clean And wonder where the time has been But I keep the light on and by the door Like I have done the year before If you come back, you'll find the room is still the same",
+  "wer": 0.14285714285714285,
+  "reference_words": 119
+ },
+ "whole_depth3#2": {
+  "md5": "bdb266e55f4f10b5d53f42cfdcaee35d",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet wet and gray Almost let you go today But I keep a light on by the door Like I've done the year before If you come back the way you came You'll find the room is still the same The radio is turned down, but it plays the songs we used to know Hypically Where the time has been But I keep a light on by the door like I had done the year before If you come back the way it came You'll find the room is still the same",
+  "wer": 0.14285714285714285,
+  "reference_words": 119
+ },
+ "whole_depth3": {
+  "md5": "bdb266e55f4f10b5d53f42cfdcaee35d",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet wet and gray Almost let you go today But I keep a light on by the door Like I've done the year before If you come back the way you came You'll find the room is still the same The radio is turned down, but it plays the songs we used to know Hypically Where the time has been But I keep a light on by the door like I had done the year before If you come back the way it came You'll find the room is still the same",
+  "wer": 0.14285714285714285,
+  "reference_words": 119
+ },
+ "whole_depth3@11": {
+  "md5": "3083b1a471051cc4a7cb4c59674a7f08",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same The radio is turned down low It plays the songs we used to know I write your name and wipe it clean And wonder where the time has been But I keep a light on by the door Like I have done a year before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.01680672268907563,
+  "reference_words": 119
+ },
+ "whole_depth3@23": {
+  "md5": "ad3aa31958c4025956002ffddf600384",
+  "transcript": "the kettle hums before the sun i count the windows one by one street is quiet wet and gray i almost let you go today but i keep a light on by the door like i have done the year before if you come back the way you came you'll find the room is still the same oh it's turned down low Oh, it plays the songs we used to know I write your name and wipe it clean And wonder where the time has been But I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.05042016806722689,
+  "reference_words": 119
+ },
+ "whole_nodraft#2": {
+  "md5": "1eaaf2cd0afce5de4a87a203aa05c10e",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on that door Like I have done the year before If you come back the way you came You'll find the room is still the same The radio is turned down, well It plays the songs we used to know Write your name and write the claim I wonder where the time has been Did I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.08403361344537816,
+  "reference_words": 119
+ },
+ "whole_nodraft": {
+  "md5": "1eaaf2cd0afce5de4a87a203aa05c10e",
+  "transcript": "The kettle hums before the sun I count the windows one by one The street is quiet, wet and gray I almost let you go today But I keep a light on that door Like I have done the year before If you come back the way you came You'll find the room is still the same The radio is turned down, well It plays the songs we used to know Write your name and write the claim I wonder where the time has been Did I keep a light on by the door Like I have done the year before If you come back the way you came You'll find the room is still the same",
+  "wer": 0.08403361344537816,
+  "reference_words": 119
+ }
+}
