@@ -4,15 +4,15 @@ Code for my articles on audio and music AI.
 
 Runnable code behind the explainers I write on how audio and music AI works. Every number, table and figure in an article comes from a script in this repository, so you can rerun it, change it and check it.
 
-By Dorien Herremans. Articles: [Music & AI on Medium](https://medium.com/@dorien-herremans/list/music-ai-3fb88d4826dd). Research papers: [dorienherremans.com/biblio](https://dorienherremans.com/biblio).
+By Dorien Herremans. Read the articles on Medium: [Music & AI list](https://medium.com/@dorien-herremans/list/music-ai-3fb88d4826dd). They also go out in my newsletter **Signal Path**, on [Substack](https://audiomusicai.substack.com/) and [LinkedIn](https://www.linkedin.com/newsletters/signal-path-7529193865405194240/). Research papers: [dorienherremans.com/biblio](https://dorienherremans.com/biblio).
 
 ## Articles
 
 | Folder | Article | What the code does |
 |---|---|---|
-| `01-what-is-an-audio-codec/` | What Is an Audio Codec? From MP3 to the Tokens Behind AI Music `[link]` | Aliasing, bit depth and noise, lossless prediction, hearing thresholds and masking, MP3 bandwidth and pre-echo, with two figures |
-| `02-neural-audio-codecs/` | Neural Audio Codecs Up Close `[link]` | One codebook against residual vector quantization on real music, codebook usage of EnCodec and DAC, a minimal trainable VQ layer |
-| `03-comparing-codecs/` | I Ran Five Neural Audio Codecs on the Same Music `[link]` | EnCodec, DAC, SNAC, Mimi, Opus and MP3 on the same clips, scored with SI-SDR, mel distance, PESQ and STOI |
+| `01-what-is-an-audio-codec/` | [What Is an Audio Codec? From MP3 to the Tokens Behind AI Music](https://medium.com/gitconnected/what-is-an-audio-codec-from-mp3-to-the-tokens-behind-ai-music-aa5d7255be2a) | Aliasing, bit depth and noise, lossless prediction, hearing thresholds and masking, MP3 bandwidth and pre-echo, with two figures |
+| `02-neural-audio-codecs/` | [Neural Audio Codecs Up Close](https://medium.com/ai-advances/neural-audio-codecs-up-close-codebooks-and-residual-vector-quantization-worked-by-hand-1f64174a8c2b) | One codebook against residual vector quantization on real music, codebook usage of EnCodec and DAC, a minimal trainable VQ layer |
+| `03-comparing-codecs/` | [I Ran Five Neural Audio Codecs on the Same Music](https://medium.com/gitconnected/i-ran-five-neural-audio-codecs-on-the-same-music-f46251b1986f) | EnCodec, DAC, SNAC, Mimi, Opus and MP3 on the same clips, scored with SI-SDR, mel distance, PESQ and STOI |
 | `04-autoregressive-diffusion-flow-matching/` | Autoregressive, Diffusion, Flow Matching `[link]` | Toy diffusion against flow matching, MusicGen and AudioLDM 2 timings |
 | `05-how-text-becomes-music/` | How Text Becomes Music `[link]` | T5 tokens and embeddings, attention and contrastive loss by hand, CLAP on real recordings and its blind spots, guidance against prompt adherence |
 | `06-generating-full-songs/` | How AI Generates a Full Song With Vocals `[link]` | Sequence lengths, lyrics laid out on a time grid (sentence- and word-level), self-similarity of real songs against chained MusicGen windows, words lost when a mix is coded as one token stream |
